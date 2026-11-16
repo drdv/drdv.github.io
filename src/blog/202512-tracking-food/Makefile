@@ -1,18 +1,12 @@
+-include $(HOME)/help.mk
+
 MAKEFLAGS := --no-print-directory --warn-undefined-variables
 LEDGER := ledger
 LEDGER_DEPS := data.ledger .ledgerrc
 
 override OUT_DIR := out
 
-EXPORT_BALANCE := balance
-
-help: URL := github.com/drdv/makefile-doc/releases/latest/download/makefile-doc.awk
-help: DIR := $(HOME)/.local/share/makefile-doc
-help: SCR := $(DIR)/makefile-doc.awk
-help: VFLAGS = -v SUB='$$(OUT_DIR)/$$(EXPORT_BALANCE):$(OUT_DIR)/$(EXPORT_BALANCE):'
-help: ## Show this help
-	@test -f $(SCR) || wget -q -P $(DIR) $(URL)
-	@awk $(VFLAGS) -f $(SCR) $(MAKEFILE_LIST)
+MAKEFILE_DOC_FLAGS := -v DSUB='<A:1>$$(OUT_DIR):$(OUT_DIR)'
 
 .PHONY: all clean
 
