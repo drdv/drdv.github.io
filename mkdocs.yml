@@ -18,8 +18,8 @@ plugins:
 
 theme:
   name: material
-  favicon: img/logo-manabiya.png
-  logo: img/logo-manabiya.png
+  # favicon: img/logo-manabiya.png
+  # logo: img/logo-manabiya.png
   palette:
     # Palette toggle for light mode
     - scheme: default

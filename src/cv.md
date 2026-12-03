@@ -11,10 +11,6 @@ I was born in Sofia, Bulgaria (20.11.1975)
 
 === "Overview"
 
-	!!! note inline ""
-
-        Consistently managing multiple projects with tight deadlines comes naturally.
-
 	!!! note inline "Scientific research"
 
 		I specialize in optimization, real-time optimal control, and dynamic simulation, with
@@ -35,11 +31,10 @@ I was born in Sofia, Bulgaria (20.11.1975)
 
 ## Professional experience
 
-!!! info "**2025.10** &mdash; present : [Manabiya](https://www.manabiya.fr)"
+!!! info "**2025.01** &mdash; **2026.11** : [Manabiya](https://www.manabiya.fr)"
 
-    **Founder & CEO** of [Manabiya](https://www.manabiya.fr) &mdash; an education center for
-	software engineering, mathematical optimization and their applications. Our courses are 
-	designed to help you help yourself!
+    **Founder & CEO** of Manabiya &mdash; an education center for
+	software engineering, mathematical optimization and their applications.
 
 !!! info "**2026.01** : [Peshachko](https://www.peshachko.bg)[^1]"
 
