@@ -6,7 +6,8 @@ LEDGER_DEPS := data.ledger .ledgerrc
 
 override OUT_DIR := out
 
-MAKEFILE_DOC_FLAGS := -v DSUB='<A:1>$$(OUT_DIR):$(OUT_DIR)'
+#MAKEFILE_DOC_FLAGS := -v DSUB='<A:1>$$(OUT_DIR):$(OUT_DIR)'
+MAKEFILE_DOC_FLAGS := -v SUBST='t$$(OUT_DIR):$(OUT_DIR)'
 
 .PHONY: all clean
 
