@@ -151,7 +151,7 @@ I was born in Sofia, Bulgaria (20.11.1975)
     + **advisor**: [Prof. Kazuya Yoshida](https://scholar.google.com/citations?user=mzUOHycAAAAJ&hl=en)
     + **awards**: Scholarship from the Japanese Ministry of Education MONBU-SHYO (**2003.04** - **2006.03**)
 
-!!! info "**2003.04** &mdash; **2006.03**: [Hirosaki University](https://www.hirosaki-u.ac.jp/en)"
+!!! info "**2002.04** &mdash; **2003.03**: [Hirosaki University](https://www.hirosaki-u.ac.jp/en)"
 
     + Department of [Mechanical Science and Engineering](https://www.st.hirosaki-u.ac.jp/english)
     + **advisor**: [Prof. Dragomir Nenchev](https://scholar.google.com/citations?user=f72Fm44AAAAJ&hl=en)
